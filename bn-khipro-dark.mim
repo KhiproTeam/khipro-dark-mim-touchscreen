@@ -519,7 +519,7 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 		)
 		(fuser
 			(cond
-				( (& (> CnstBufr 3)(= FuserID 3))
+				( (& (> CnstBufr 3) (| (= FuserID 3)(= FuserID 5) ) )
 					(cond
 						;; SMALL GROUP SUPPORT
 						((& (= Cnst4 1) (= Cnst3 2) (= Cnst2 15) (> Cnst1 0)) (move cstm2) (delete cstm4) (delete @-) (insert "ক্ষ্ণ") (insert ?্) (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct))
@@ -563,7 +563,7 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 					)
 					(set just_fused 1)
 				)
-				( (& (> CnstBufr 2)(= FuserID 2))
+				( (& (> CnstBufr 2) (| (= FuserID 2)(= FuserID 3)(= FuserID 5) ) )
 					(cond
 						((& (= Cnst3 1) (= Cnst2 2) (= Cnst1 15)) (move cstm1) (delete cstm3) (delete @-) (insert "ক্ষ্ণ") (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct))
 						((& (= Cnst3 1) (= Cnst2 2) (= Cnst1 20)) (move cstm1) (delete cstm3) (delete @-) (insert "ক্ষ্ণ") (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct))
@@ -608,7 +608,7 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 					)
 					(set just_fused 1)
 				)
-				( (& (> CnstBufr 1)(= FuserID 1))
+				( (& (> CnstBufr 1) (| (= FuserID 1)(= FuserID 2)(= FuserID 3)(= FuserID 5) ) )
 					(cond
 						((& (= Cnst2 1) (= Cnst1 2)) (move cstm1) (delete cstm2) (delete @-) (insert "ক্ষ") (set CnstID 39) (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct))
 						((& (= Cnst2 1) (= Cnst1 30)) (move cstm2) (insert ?্) (move @>) (delete @-) (set CnstID 39) (reset_cnst_buffer_after_cnjnct))
