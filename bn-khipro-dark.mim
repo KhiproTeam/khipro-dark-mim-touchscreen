@@ -562,6 +562,9 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 						(1 (move cstm4) (insert ?্) (move cstm3) (insert ?্) (move cstm2) (insert ?্) (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct))
 					)
 					(set just_fused 1)
+					(cond ;; buffer size 4
+						((= FuserID 5) (insert "/") (shift slash_state))
+					)
 				)
 				( (& (> CnstBufr 2) (| (= FuserID 2)(= FuserID 3)(= FuserID 5) ) )
 					(cond
@@ -607,6 +610,10 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 						(1 (move cstm3) (insert ?্) (move cstm2) (insert ?্) (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct) )
 					)
 					(set just_fused 1)
+					(cond ;; buffer size 3
+						((= FuserID 5) (insert "//") (shift slash_state))
+						((= FuserID 3) (insert "/") (shift slash_state))
+					)
 				)
 				( (& (> CnstBufr 1) (| (= FuserID 1)(= FuserID 2)(= FuserID 3)(= FuserID 5) ) )
 					(cond
@@ -643,6 +650,11 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 						(1 (move cstm2) (insert ?্) (move @>) (delete @-) (reset_cnst_buffer_after_cnjnct) )
 					)
 					(set just_fused 1)
+					(cond ;; buffer size 2
+						((= FuserID 5) (insert "///") (shift slash_state))
+						((= FuserID 3) (insert "//") (shift slash_state))
+						((= FuserID 2) (insert "/") (shift slash_state))
+					)
 				)
 
 
