@@ -927,7 +927,7 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 					(delete @-) (insert "ঁ") (insert "/") (shift slash_state)
 				)
 				((& (= CnstBufr 4) (= FuserID 5))
-					(shift slash_state)
+					(delete @-) (insert "ঁ") (shift slash_state)
 				)
 			)
 		)
